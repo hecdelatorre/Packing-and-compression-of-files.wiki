@@ -1,41 +1,35 @@
 * gzip
   
-  ```bashag-0-1geodktkqag-1-1geodktkq
-  gzip file
-  ```
+  |               | Instruction                   | Result  |
+  | ------------- | ----------------------------- | ------- |
+  | Compression   | gzip file                     | file.gz |
+  | Compression   | cat file \| gzip > file.gz    | file.gz |
+  | Decompression | gzip -d file.gz               | file    |
+  | Decompression | cat file.gz \| gzip -d > file | file    |
 
 * bzip2
   
-  ```bash
-  
-  ```
+  |               | Instruction | Result |
+  | ------------- | ----------- | ------ |
+  | Compression   |             |        |
+  | Compression   |             |        |
+  | Decompression |             |        |
+  | Decompression |             |        |
 
 * lzip
   
-  ```bash
   
-  ```
 
 * lzma
   
-  ```bash
   
-  ```
 
 * lzop
   
-  ```bash
   
-  ```
 
 * xz
   
-  ```bash
   
-  ```
 
 * zstd
-  
-  ```bash
-  
-  ```
