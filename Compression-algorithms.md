@@ -1,13 +1,13 @@
-## flags
+## Flags
 
-| flag       | Abbreviated | Complete     |
-|:----------:|:-----------:|:------------:|
-| compress   | -z          | --compress   |
-| decompress | -d          | --decompress |
-| keep       | -k          | --keep       |
-| fast       | -1          | --fast       |
-| best       | -9          | --best       |
-| verbose    | -v          | --verbose    |
+| UNIX-style | GNU-style    |
+|:----------:|:------------:|
+| -z         | --compress   |
+| -d         | --decompress |
+| -k         | --keep       |
+| -1         | --fast       |
+| -9         | --best       |
+| -v         | --verbose    |
 
 ## bzip2
 
