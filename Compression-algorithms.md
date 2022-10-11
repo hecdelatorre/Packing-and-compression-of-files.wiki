@@ -1,4 +1,15 @@
-**bzip2** 
+## flags
+
+| flag       | Abbreviated | Complete     |
+|:----------:|:-----------:|:------------:|
+| compress   | -z          | --compress   |
+| decompress | -d          | --decompress |
+| keep       | -k          | --keep       |
+| fast       | -1          | --fast       |
+| best       | -9          | --best       |
+| verbose    | -v          | --verbose    |
+
+## bzip2
 
 | Compression | Decompression | Level (1-9) | Instruction                     | Result   |
 |:-----------:|:-------------:|:-----------:| ------------------------------- |:-------- |
@@ -11,7 +22,7 @@
 | -           | +             | -           | bzip2 -d file.bz2               | file     |
 | -           | +             | -           | cat file.bz2 \| bzip2 -d > file | file     |
 
-**gzip**
+## gzip
 
 | Compression | Decompression | Level (1-9) | Instruction                   | Result  |
 |:-----------:|:-------------:|:-----------:| ----------------------------- | ------- |
@@ -22,7 +33,7 @@
 | -           | +             | -           | gzip -d file.gz               | file    |
 | -           | +             | -           | cat file.gz \| gzip -d > file | file    |
 
-**lzip**
+## lzip
 
 | Compression | Decompression | Level (1-9) | Instruction                   | Result  |
 |:-----------:|:-------------:|:-----------:| ----------------------------- |:------- |
@@ -33,7 +44,7 @@
 | -           | +             | -           | lzip -d file.lz               | file    |
 | -           | +             | -           | cat file.lz \| lzip -d > file | file    |
 
-**lzma**
+## lzma
 
 | Compression | Decompression | Level (1-9) | Instruction                     | Result    |
 |:-----------:|:-------------:|:-----------:| ------------------------------- |:--------- |
@@ -46,7 +57,7 @@
 | -           | +             | -           | lzma -d file.lzma               | file      |
 | -           | +             | -           | cat file.lzma \| lzma -d > file | file      |
 
-**lzop**
+## lzop
 
 | Compression | Decompression | Level (1-9) | Instruction                    | Result   |
 |:-----------:|:-------------:|:-----------:| ------------------------------ |:-------- |
@@ -57,7 +68,7 @@
 | -           | +             | -           | lzop -d file.lzo               | file     |
 | -           | +             | -           | cat file.lzo \| lzop -d > file | file     |
 
-**xz**
+## xz
 
 | Compression | Decompression | Level (1-9, e) | Instruction                 | Result  |
 |:-----------:|:-------------:|:--------------:| --------------------------- |:------- |
@@ -72,7 +83,7 @@
 | -           | +             | -              | xz -d file.xz               | file    |
 | -           | +             | -              | cat file.xz \| xv -d > file | file    |
 
-zstd
+## zstd
 
 | Compression | Decompression | Level (1-19) | Instruction                     | Result   |
 |:-----------:|:-------------:|:------------:| ------------------------------- |:-------- |
