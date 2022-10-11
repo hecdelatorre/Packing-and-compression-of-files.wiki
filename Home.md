@@ -1,1 +1,5 @@
-Welcome to the Packing-and-compression-of-files wiki!
+### Content
+
+* [Compression algorithms](Compression-algorithms)
+* [Packaging and compression](Packaging-and-compression)
+* [Splitting-files](Splitting-files)
