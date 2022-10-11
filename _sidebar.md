@@ -27,3 +27,7 @@
   * [Use with curl](Packaging-and-compression#use-with-curl)
 
 * [Splitting-files](Splitting-files)
+  
+  * [Flags](Splitting-files#flags)
+  
+  * [Use of Split](Splitting-files#use-of-split)
